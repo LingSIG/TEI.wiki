@@ -13,7 +13,7 @@ The pull request also contains a sketchy fragment that identifies the place in t
 ### Quick links
 1. [pull request (diff)](https://github.com/LingSIG/TEI/pull/1/files)
 1. [pull request (comments)](https://github.com/LingSIG/TEI/pull/1)
-1. spec documentation of att.referring
-1. (modest) modification of the relevant Guidelines chapter
+1. [spec documentation of att.referring](https://lingsig.github.io/attReferring/html/ref-att.referring.html)
+1. [(modest) modification of the relevant Guidelines chapter](https://lingsig.github.io/attReferring/html/AI.html#AISP)
 
 

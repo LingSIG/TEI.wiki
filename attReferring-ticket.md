@@ -11,6 +11,7 @@ At the same time, other elements can be members of `att.referring`, notably `<se
 The pull request also contains a sketchy fragment that identifies the place in the Guidelines where the current mechanism is discussed and where modifications should appear if the Council accepts the ticket. Since we realise that the exact potential text, and the values used in it, are subject to debate, we do not provide more at this moment but declare willingness to elaborate on it if the Council gives this ticket green light.
 
 ### Quick links
+**Note that the links to pull requests need to be changed in the actual ticket!**
 1. [pull request (diff)](https://github.com/LingSIG/TEI/pull/1/files)
 1. [pull request (comments)](https://github.com/LingSIG/TEI/pull/1)
 1. [spec documentation of att.referring](https://lingsig.github.io/attReferring/html/ref-att.referring.html)

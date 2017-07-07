@@ -4,6 +4,7 @@ There usually will be a project among the current [LingSIG tasks](https://github
 
 * attReferring: [project](https://github.com/orgs/LingSIG/projects/2), [branch](https://github.com/LingSIG/TEI/tree/attReferring), [[prose|attReferring-ticket]]
 * wordAttributes: [project](https://github.com/orgs/LingSIG/projects/1), [branch](https://github.com/LingSIG/TEI/tree/wordAttributes), [prose](https://github.com/LingSIG/wordAttributes/wiki) (for historical reasons, in a somewhat different space; see attReferring for the current setup)
+* appInfo: [project](https://github.com/orgs/LingSIG/projects/4), [branch](https://github.com/LingSIG/TEI/tree/appInfo), [[prose|appInfo-ticket]]
 
 
 

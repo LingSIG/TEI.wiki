@@ -4,7 +4,7 @@
 1. [pull request (comments)](https://github.com/LingSIG/TEI/pull/1)
 1. [spec documentation of att.referring](https://lingsig.github.io/attReferring/html/ref-att.referring.html)
 1. [(modest) modification of the relevant Guidelines chapter](https://lingsig.github.io/attReferring/html/AI.html#AISP)
-1. The history and discussion for this set of changes is to be found at https://github.com/laurentromary/stdfSpec/issues/16
+1. Initial discussion on this set of changes is to be found at https://github.com/laurentromary/stdfSpec/issues/16
 
 This ticket addresses the issue of efficient and standards-compliant delimitation of textual spans/segments in language resources encoded in the TEI. This is needed for any kind of linguistic annotation, where not only sentences should be clearly marked up, but also phrases, words/tokens and sometimes also sub-word (morphological) elements, because all these objects may serve as anchors for sets of linguistic features.
 
@@ -24,3 +24,5 @@ The pull request also contains a sketchy fragment that identifies the place in t
 1. P5/Source/Specs/teidata.referring.xml -- data definition used by att.referring
 1. P5/Source/Specs/span.xml -- thinned down, added to att.referring
 
+### Extent of changes
+The change, as proposed in this ticket / initial pull request is practically not visible to the end-user of the Guidelines (it basically exposes att.referring as a target of potential customization). We would like to ask that the Council consider adding `<seg>` to att.referring as well.

@@ -1,3 +1,5 @@
+**(Ticket submitted: https://github.com/TEIC/TEI/issues/1666 )**
+
 ### Quick links
 **Note that the links to pull requests need to be changed in the actual ticket!**
 1. [pull request (diff)](https://github.com/LingSIG/TEI/pull/1/files)

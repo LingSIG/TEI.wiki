@@ -1,2 +1,0 @@
-This is a placeholder, for the time being.
-This space will contain the prose for the feature request concerning the `@reg` attribute for regularized spelling, to be used in historical corpora. This is part of a LingSIG project (https://github.com/orgs/LingSIG/projects/8), and the corresponding repository branch is located at https://github.com/LingSIG/TEI/tree/regAttribute

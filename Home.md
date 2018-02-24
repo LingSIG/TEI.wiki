@@ -1,4 +1,4 @@
-This wiki provides place for work on feature requests accompanying code submissions (in the form of pull requests).
+This wiki provides place for work on feature requests accompanying code submissions (in the form of pull requests). Many of the branches are monitored at [the Paderborn Jenkins server](http://jenkins-paderborn.tei-c.org/view/LingSIG/) managed by Peter Stadler (thanks, Peter!).
 
 There usually will be a project among the current [LingSIG tasks](https://github.com/orgs/LingSIG/projects) with a corresponding branch in our fork of the TEI code. The feature request will then combine prose prepared as a wiki subpage with code generated in a dedicated branch. A project is just a handy device to identify people involved, gather together subsets of issues, etc. (Please note: links to projects only work for members of this organisation (i.e., members of LingSIG). But membership is open, so all you need to do is declare your wish to participate, at the [mailing list](https://listserv.brown.edu/archives/cgi-bin/wa?A0=TEI-LINGUISTICS) or directly.)
 

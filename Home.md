@@ -6,6 +6,9 @@ There usually will be a project among the current [LingSIG tasks](https://github
 * wordAttributes: [project](https://github.com/orgs/LingSIG/projects/1), [branch](https://github.com/LingSIG/TEI/tree/wordAttributes), [prose](https://github.com/LingSIG/wordAttributes/wiki) (for historical reasons, in a somewhat different space; see attReferring for the current setup)
 * normAttribute: [project](https://github.com/orgs/LingSIG/projects/8), [branch](https://github.com/LingSIG/TEI/tree/normAttribute), [Jenkins](http://jenkins-paderborn.tei-c.org/view/LingSIG/job/TEIP5-LingSIG-normAttribute/), [[prose|normAttribute-ticket]]
 * appInfo: [project](https://github.com/orgs/LingSIG/projects/4), [branch](https://github.com/LingSIG/TEI/tree/appInfo), [[prose|appInfo-ticket]]
+* linguistic documentation: [branch](https://github.com/LingSIG/TEI/tree/linguistic-documentation), [Jenkins](http://jenkins-paderborn.tei-c.org/view/LingSIG/job/TEIP5-LingSIG-linguistic-documentation/), [[wiki page|linguistic-documentation]] (this branch is meant to be re-used for whatever documentation is being produced).
+
+
 
 
 

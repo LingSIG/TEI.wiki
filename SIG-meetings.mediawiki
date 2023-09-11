@@ -15,8 +15,9 @@ The content of this page has been transferred directly from a section of https:/
 * The [[LingSIG in Graz, Sep 2019|10th meeting]]... conGraz!
 * A hiatus followed (guess why) but the LingSIG came back in 2022, in Newcastle-upon-Tyne ([https://sourceforge.net/projects/lingsig/files/Documents/SIG%20meeting%202022/LingSIG-TEI-2022.pdf/download slides]).
 * At this point, virtual meetings begin, so that the SIG can keep in touch between MMs. The first virtual meeting was held in March 2023 (slides: when ready).
-* Then there was the second virtual meeting, and the third, and finally the hybrid meeting in Paderborn. They all deserve to get documented and we are going to do that, eventually. For now, these are links to the relevant Gdocs:
-** 1st: https://docs.google.com/document/d/1CtxBYWwc37DTechP-UEHPbXXrq9BXgf8CCTlRMmGR3g/edit
-** 2nd: https://docs.google.com/document/d/1fdsSWXhb2vu9ZkPyHoMj2vetqbnrtCmxkchovU50i7A/edit
-** 3rd: https://docs.google.com/document/d/16ESAn95DLoNtm-EobpuFO1bNJvlm7gNLV_yZLTu1BtQ/edit
+* Then there was the second virtual meeting, and two more, and finally the hybrid meeting in Paderborn. They all deserve to get documented and we are going to do that, eventually. For now, these are links to the relevant Gdocs:
+** 1st: https://docs.google.com/document/d/1cPwhoTmcr2uuKHCDgEGO7fRvyvFtW9h8rAkrTyN_zN0/edit#
+** 2nd: https://docs.google.com/document/d/1CtxBYWwc37DTechP-UEHPbXXrq9BXgf8CCTlRMmGR3g/edit#
+** 3rd: https://docs.google.com/document/d/1fdsSWXhb2vu9ZkPyHoMj2vetqbnrtCmxkchovU50i7A/edit#
+** 4th: https://docs.google.com/document/d/16ESAn95DLoNtm-EobpuFO1bNJvlm7gNLV_yZLTu1BtQ/edit#
 ** Paderborn: 

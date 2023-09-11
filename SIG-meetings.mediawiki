@@ -1,0 +1,22 @@
+=== Meetings ===
+The content of this page has been transferred directly from a section of https://wiki.tei-c.org/index.php?title=SIG:TEI_for_Linguists . The red links are pointing to pages from there that need to get transferred separately...
+
+'''TODO: convert to markdown and extend'''
+
+* The first official meeting took place in Zadar, on 13 November 2010; see the [[Zadar, 13 November 2010, Agenda|agenda]] and the [[TEI for Linguists - minutes - 13nov10|minutes]]. The meeting was preceded by the LLiZ (Linguistic Lunch in Zadar) and a poster presentation.
+* The second meeting took place in [[LingSIG in Würzburg, Oct 2011|Würzburg, on 14 October 2011]]. The meeting presented the [https://www.zotero.org/groups/tei-lingsig/items LingSIG bibliography maintained as a Zotero library], for everyone to use and add to (please?). Its recurring theme was "keep the SIG aware about the stuff you're doing". ([http://sourceforge.net/projects/lingsig/files/Documents/SIG%20meeting%202011/LingSIG_14oct11_Piotr%2BAndreas.pdf/download slides])
+* The third meeting took place in College Station, TX. ([http://sourceforge.net/projects/lingsig/files/Documents/SIG%20meeting%202012/LingSIG_TEI-MM-2012.pdf/download slides])
+* The fourth meeting took place on Oct 3 2013 in Rome. ([http://sourceforge.net/projects/lingsig/files/Documents/SIG%20meeting%202013/LingSIG-2013.pdf/download slides]). It was preceded by a workshop on the "[http://corpora.ids-mannheim.de/queryTEI.html Perspectives on querying TEI-annotated data]", co-organised by the conveners of the SIG.
+* Due to an interplay of mostly unforeseen factors, the fifth meeting in Chicago was the least fruitful of all. Let's make sure that it will remain an edge case.
+* The sixth meeting took place in [http://tei2015.huma-num.fr/en/ Lyon], on Thursday, October 29th. It featured [[LingSIG in Lyon, Oct 2015|four presentations and discussion]].
+* The [[LingSIG_in_Vienna,_Sep_2016|seventh meeting]] took place in Vienna, during [http://tei2016.acdh.oeaw.ac.at/ TEI-MM-2016], and featured a half-day workshop devoted to lexical and terminological representations.
+* The [[LingSIG_in_Victoria,_Nov_2017|8th meeting]] was held in [http://hcmc.uvic.ca/tei2017/index.php Victoria, BC].
+* The [[LingSIG_in_Tokyo,_Sep_2018|9th meeting]] was held during the [https://tei2018.dhii.asia/ Tokyo conference]. Topic: the limits of the TEI and how to push them.
+* The [[LingSIG in Graz, Sep 2019|10th meeting]]... conGraz!
+* A hiatus followed (guess why) but the LingSIG came back in 2022, in Newcastle-upon-Tyne ([https://sourceforge.net/projects/lingsig/files/Documents/SIG%20meeting%202022/LingSIG-TEI-2022.pdf/download slides]).
+* At this point, virtual meetings begin, so that the SIG can keep in touch between MMs. The first virtual meeting was held in March 2023 (slides: when ready).
+* Then there was the second virtual meeting, and the third, and finally the hybrid meeting in Paderborn. They all deserve to get documented and we are going to do that, eventually. For now, these are links to the relevant Gdocs:
+** 1st: https://docs.google.com/document/d/1CtxBYWwc37DTechP-UEHPbXXrq9BXgf8CCTlRMmGR3g/edit
+** 2nd: https://docs.google.com/document/d/1fdsSWXhb2vu9ZkPyHoMj2vetqbnrtCmxkchovU50i7A/edit
+** 3rd: https://docs.google.com/document/d/16ESAn95DLoNtm-EobpuFO1bNJvlm7gNLV_yZLTu1BtQ/edit
+** Paderborn: 

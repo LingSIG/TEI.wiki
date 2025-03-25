@@ -1,0 +1,73 @@
+[[Category:Community]]
+[[Category:SIG|Linguistics]]
+[[Category:SIG:Linguistics| ]]
+
+== Aims ==
+
+This Special Interest Group is meant for those interested in linguistics, in the TEI, and in putting the two together.
+
+== Contact details, information ==
+
+* [http://listserv.brown.edu/archives/cgi-bin/wa?A0=TEI-LINGUISTICS Mailing list subscription page] (acts as an unofficial list of members)
+* [https://github.com/LingSIG LingSIG at GitHub]
+* [https://sourceforge.net/projects/lingsig/files/Documents/ LingSIG and related presentations], hosted at SourceForge
+* [http://jenkins-paderborn.tei-c.org/view/LingSIG/ Mr. Jenkins makes sure that our XML is good-mannered]
+
+== Activities ==
+The SIG activities include official meetings at TEI-MMs, conference reports and e-mail exchange on the mailing list. As part of its activity, the SIG attempted to [[SIG:Linguistics - bibliography|track and record]] papers that deal with using various markup standards for the purpose of encoding linguistic analyses and language resources. That list is not maintained (but you're welcome to change that).
+
+=== Tickets/Issues ===
+The "LingSIG" label may be used in the GitHub ticketing system to informally indicate items that either have been posted as a result of LingSIG-related work or that could possibly benefit from extra attention on the group's part. Nothing more beyond that is implied; in particular, the label is not meant to exclude any other SIGs or individuals from the discussion.
+
+* [https://github.com/TEIC/TEI/issues?utf8=%E2%9C%93&q=label%3ASIG%3ALingSIG+ relevant GitHub issues]
+* [https://sourceforge.net/p/tei/bugs/search?q=labels:LingSIG Bugs in the LingSIG's scope of interest (at SourceForge, of historical value only)]
+* [https://sourceforge.net/p/tei/feature-requests/search?q=labels:LingSIG Feature Requests in the LingSIG's scope of interest (at SourceForge, of historical value only)]
+
+=== Meetings ===
+* The first official meeting took place in Zadar, on 13 November 2010; see the [[Zadar, 13 November 2010, Agenda|agenda]] and the [[TEI for Linguists - minutes - 13nov10|minutes]]. The meeting was preceded by the LLiZ (Linguistic Lunch in Zadar) and a poster presentation.
+* The second meeting took place in [[LingSIG in Würzburg, Oct 2011|Würzburg, on 14 October 2011]]. The meeting presented the [https://www.zotero.org/groups/tei-lingsig/items LingSIG bibliography maintained as a Zotero library], for everyone to use and add to (please?). Its recurring theme was "keep the SIG aware about the stuff you're doing". ([http://sourceforge.net/projects/lingsig/files/Documents/SIG%20meeting%202011/LingSIG_14oct11_Piotr%2BAndreas.pdf/download slides])
+* The third meeting took place in College Station, TX. ([http://sourceforge.net/projects/lingsig/files/Documents/SIG%20meeting%202012/LingSIG_TEI-MM-2012.pdf/download slides])
+* The fourth meeting took place on Oct 3 2013 in Rome. ([http://sourceforge.net/projects/lingsig/files/Documents/SIG%20meeting%202013/LingSIG-2013.pdf/download slides]). It was preceded by a workshop on the "[http://corpora.ids-mannheim.de/queryTEI.html Perspectives on querying TEI-annotated data]", co-organised by the conveners of the SIG.
+* Due to an interplay of mostly unforeseen factors, the fifth meeting in Chicago was the least fruitful of all. Let's make sure that it will remain an edge case.
+* The sixth meeting took place in [http://tei2015.huma-num.fr/en/ Lyon], on Thursday, October 29th. It featured [[LingSIG in Lyon, Oct 2015|four presentations and discussion]].
+* The [[LingSIG_in_Vienna,_Sep_2016|seventh meeting]] took place in Vienna, during [http://tei2016.acdh.oeaw.ac.at/ TEI-MM-2016], and featured a half-day workshop devoted to lexical and terminological representations.
+* The [[LingSIG_in_Victoria,_Nov_2017|8th meeting]] was held in [http://hcmc.uvic.ca/tei2017/index.php Victoria, BC].
+* The [[LingSIG_in_Tokyo,_Sep_2018|9th meeting]] was held during the [https://tei2018.dhii.asia/ Tokyo conference]. Topic: the limits of the TEI and how to push them.
+* The [[LingSIG in Graz, Sep 2019|10th meeting]]... conGraz!
+* A hiatus followed (guess why) but the LingSIG came back in 2022, in Newcastle-upon-Tyne ([https://sourceforge.net/projects/lingsig/files/Documents/SIG%20meeting%202022/LingSIG-TEI-2022.pdf/download slides]).
+* At this point, virtual meetings begin, so that the SIG can keep in touch between MMs. The first virtual meeting was held in March 2023 (slides: when ready).
+
+== Bibliography ==
+The SIG has put together an initial bibliography of works relevant to linguistics and markup (TEI in particular but not only -- the world is full of sources of inspiration). The [[SIG:Linguistics - bibliography |bibliography]] is maintained as a Zotero resource. No one in particular is responsible for maintaining the resource, so everyone is... please feel welcome to help expand it.
+
+== Projects ==
+TEI projects with a linguistic focus<br /> 
+(''this is an open list'', please feel welcome to edit or make suggestions for inclusion!)
+
+* [[Trafilatura]]
+* [[FreeDict]] 
+* [[TXM]]
+* [https://sourceforge.net/projects/octc/ Open Content Text Corpus] (it needs you)
+* [[FSD Validator]] (you need it)
+* [https://github.com/LingSIG GitHub repositories of the LingSIG]
+
+== The most relevant chapters of the Guidelines ==
+* [http://www.tei-c.org/release/doc/tei-p5-doc/en/html/TS.html 8. Transcriptions of Speech]
+* [http://www.tei-c.org/release/doc/tei-p5-doc/en/html/DI.html 9. Dictionaries]: we need to have a plan so that the NLP community does consider this as a default vocabulary for representing NLP lexica (e.g. full form lexica)
+* [http://www.tei-c.org/release/doc/tei-p5-doc/en/html/CC.html 15. Language Corpora]
+* [http://www.tei-c.org/release/doc/tei-p5-doc/en/html/AI.html 17. Simple Analytic Mechanisms]
+* [http://www.tei-c.org/release/doc/tei-p5-doc/en/html/FS.html 18. Feature Structures]
+* [http://www.tei-c.org/release/doc/tei-p5-doc/en/html/NH.html 20. Non-hierarchical Structures]
+* [http://www.tei-c.org/Vault/GL/P3/TE.htm Terminology chapter, now gone; a half-spoken promise of its return lingers in the air]
+
+== Related SIGs ==
+* [[SIG:Ontologies|Ontologies]]
+* [[SIG:Computer-Mediated_Communication|Computer-Mediated Communication]]
+* [[SIG:Tools|Tools]] (inactive)
+* [[SIG:Overlap|Overlap]] (inactive)
+
+== History ==
+* Here's [https://listserv.brown.edu/archives/cgi-bin/wa?A2=TEI-L;28ba674e.1007 how it began]
+* TEI Guidelines have their apocrypha as well, here's one on [http://www.tei-c.org/Activities/Workgroups/SO/sow05.xml corpus annotation]. Note that it is absolutely non-normative, included here to give credit to the original Working Group and to provide a platform to either elaborate on or to diverge from.
+
+The first official meeting of the SIG took place on 13 November 2010 at the [http://www.tei-c.org/Membership/Meetings/2010/ TEI-MM in Zadar]. This meeting was preceded by a reconnaissance lunch (we liked both the intel and the food) and a Poster Slam presentation (boyakasha...).
